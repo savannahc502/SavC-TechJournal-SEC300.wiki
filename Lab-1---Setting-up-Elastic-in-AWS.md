@@ -182,3 +182,22 @@ be indexed
   * Otherwise, issue with file
   * `Make sure it has a similar syntax to the above example -- the other log will be a default that you cannot use`
 * Test with curl http://172.31.83.57:9200/your_index/_search?pretty=true
+
+***
+Install Kibana
+* sudo apt-get install kibana
+* sudo micro /etc/kibana/kibana.yml
+  - server.port: 5601
+  - server.host: '<YourPrivateIP>'
+  - elasticsearch.hosts: ["http://<YourPrivateIP>:9200"]
+* sudo service kibana start
+* Open up Kibana in your laptop browser with: http://Public_IP_of_Ubuntu:5601. You will be presented with the Kibana home page
+  - Add an Index Pattern to display to Logstash Index
+  - Go to Stack Management → Kibana -> Index Patterns - select “Create Index Pattern”
+  - Enter “logstash-*” as the index pattern, and in the next step select @timestamp as your Time
+Filter field. > Create index pattern
+
+Use Kibana to query data
+* In the Navigation Menu (3 lines) Go to the Analytics- Discover tab
+* Use the time filter in the Upper Right to find a time window that includes the Apache Log data.
+* Use the search bar
