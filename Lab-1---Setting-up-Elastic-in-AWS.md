@@ -1,3 +1,6 @@
+Some material may be copied from my notes, textbooks, online sources, and Champlain College's materials. **Copying from this or any of my wikis is discouraged due to your risk of committing plagiarism and copyright issues.** 
+
+***
 What is AWS? 
 * "Amazon Web Services, Inc. is a subsidiary of Amazon that provides on-demand cloud computing platforms and APIs to individuals, companies, and governments, on a metered, pay-as-you-go basis. Clients will often use this in combination with autoscaling" [Wiki](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwi4sea6mrOCAxX7jokEHdajB-gQmhN6BAhYEAI&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FAmazon_Web_Services&usg=AOvVaw2HqaaMZaOPSziSWVbmvNOg&opi=89978449)
   * What is meant by API?
