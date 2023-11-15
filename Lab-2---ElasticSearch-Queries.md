@@ -144,9 +144,17 @@ In addition to URI Searches, Elasticsearch also provides a request body search w
 
 ## Step 4: Elasticsearch Query Challenges
 
-Part 1: 
+Part 1: Elasticsearch URI Searches
 * Go to your Kibana page (http://your_public_ip:5601) and review the log entries for the apache logs ingested via logstash (Analytics-Discover)
 * Identify some of the parameters (fields) in the log entry (such as "message", "referrer", "verb", "clientip", "request"
 * Use curl with the _search api call to query for specific parameter/value entries in the Apache log.
 * Remember - syntax will be like "curl -XGET 'ip_of_server:9200/_search?q=parameter:value&pretty' 
 * Submit Screenshots of at least two different successful  URI queries of apache log data
+
+Part 2: Elasticsearch Query DSL
+* Do some research on example Query DSL queries
+* The Query DSL on this page is a good starting point https://www.elastic.co/guide/en/elasticsearch/reference/current/search-your-data.html
+* Review the data that is returned from your queries against the Apache logs
+* Demonstrate 2 examples of using a Query DSL to retrieve data from the Apache logs
+* can use curl or Kibana Console (from Kibana: Management - DevTools)
+* Submit Screenshots of at least two different successful Query DSL queries
