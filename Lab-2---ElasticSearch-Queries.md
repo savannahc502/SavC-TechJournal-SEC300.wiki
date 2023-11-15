@@ -126,3 +126,27 @@ Other Examples:
 My own queries: 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SEC300/assets/113316987/cceeeab0-5c33-4aa6-b8fd-1bd6cb4a35c9)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC300/assets/113316987/e100f9c6-30a3-4db9-bd80-440ac027708b)
+
+***
+
+## Step 3: Elasticsearch Query DSL
+
+In addition to URI Searches, Elasticsearch also provides a request body search with a Query DSL for more advanced searches. There is a wide array of options available in these kinds of searches, and can mix and match different options to get results.
+* Query DSL contains two kinds of clauses:
+  * leaf query clauses that look for a value in a specific field, and
+  * compound query clauses (which might contain one or several leaf query clauses).
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC300/assets/113316987/a0ef67a3-d31f-4bef-bac4-cd7cdc84e3f5)
+
+***
+
+## Step 4: Elasticsearch Query Challenges
+
+Part 1: 
+* Go to your Kibana page (http://your_public_ip:5601) and review the log entries for the apache logs ingested via logstash (Analytics-Discover)
+* Identify some of the parameters (fields) in the log entry (such as "message", "referrer", "verb", "clientip", "request"
+* Use curl with the _search api call to query for specific parameter/value entries in the Apache log.
+* Remember - syntax will be like "curl -XGET 'ip_of_server:9200/_search?q=parameter:value&pretty' 
+* Submit Screenshots of at least two different successful  URI queries of apache log data
