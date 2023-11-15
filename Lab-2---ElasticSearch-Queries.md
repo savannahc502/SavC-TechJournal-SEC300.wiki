@@ -146,6 +146,7 @@ In addition to URI Searches, Elasticsearch also provides a request body search w
 
 Part 1: Elasticsearch URI Searches
 * Go to your Kibana page (http://your_public_ip:5601) and review the log entries for the apache logs ingested via logstash (Analytics-Discover)
+  - _Make sure to change the time period in the top right corner!_
 * Identify some of the parameters (fields) in the log entry (such as "message", "referrer", "verb", "clientip", "request"
 * Use curl with the _search api call to query for specific parameter/value entries in the Apache log.
 * Remember - syntax will be like "curl -XGET 'ip_of_server:9200/_search?q=parameter:value&pretty' 
