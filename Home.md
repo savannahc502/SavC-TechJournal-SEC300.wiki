@@ -3,3 +3,5 @@ Welcome to the SavC-TechJournal-SEC300 wiki! This chronicles my labs and notes f
 ***
 
 [[Lab 1 - Setting up Elastic in AWS]]
+
+[[Lab 2 - ElasticSearch Queries]]
