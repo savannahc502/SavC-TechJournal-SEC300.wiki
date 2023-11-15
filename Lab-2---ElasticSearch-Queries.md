@@ -5,6 +5,11 @@ PreLab:
 * The Public IPv4 address will change every new session
 * When next login your system make sure to start everything again > Start in this order: Elasticsearch, Logstash, Kibana > `sudo service insertservicename start`
   - `sudo service insertservicename status` to check if it is running
+  - Check Kibana with: http://Public_IP_of_Ubuntu:5601.
 
+***
 
+_**Step 1: Using API to create Indices and Add Documents**_
+
+Indexing is the process of adding data to Elasticsearch. This is because when you feed data into Elasticsearch the data is placed into [Apache Lucene](https://lucene.apache.org/core/)
  
