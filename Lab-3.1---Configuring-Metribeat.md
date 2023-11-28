@@ -41,3 +41,11 @@ Configure metricbeats:
 * `sudo metricbeat test config -e` shows you config info and output should end with "Config OK"
 * Use Metricbeat "setup" command to load the recommended index template for writing to Elasticsearch and deploy the sample dashboards for visualizing the data in Kibana.
   - `sudo metricbeat setup -e` (may take a while and should complete without errors)
+
+File Configuration: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC300/assets/113316987/7f7e3910-399d-4b45-bba8-6a11693ade8b)
+
+***
+
+Starting metricbeats: 
