@@ -33,9 +33,11 @@ Configure metricbeats:
 * `sudo micro metricbeat.yml`
   - In the Kibana section
     - uncomment hosts
-    - change localhost to the IP of your ELK server
+    - change localhost to the IP of your ELK server (delete the word localhost and replace with IP)
   - In the Output-Elasticsearch section
     - change localhost to the IP of your ELK server
 * `sudo metricbeat modules list|more` will show all the supported modules. You should see that "system" is enabled by default
 * `sudo metricbeat modules enable apache` will also enable the Apache module
 * `sudo metricbeat test config -e` shows you config info and output should end with "Config OK"
+* Use Metricbeat "setup" command to load the recommended index template for writing to Elasticsearch and deploy the sample dashboards for visualizing the data in Kibana.
+  - `sudo metricbeat setup -e` (may take a while and should complete without errors)
