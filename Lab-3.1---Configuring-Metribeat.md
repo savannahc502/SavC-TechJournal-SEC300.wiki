@@ -49,3 +49,14 @@ File Configuration:
 ***
 
 Starting metricbeats: 
+* Doublecheck that elasticsearch, logstash, and kibana are all running
+* Start metricbeat: `sudo service metricbeat start`
+* In the side navigation of kibana, click Discover. To see Metricbeat data, make sure the predefined metricbeat-* index pattern is selected. You should see logs from the Metricbeat Agent showing up.
+* In the Dashboard section: 
+  * [Metricbeat System] Overview ECS - should provide an overview of the system status
+  * [Metricbeat Apache] Overview ECS - it provides info on Apache
+
+***
+
+Metricbeat Analysis
+
