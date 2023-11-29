@@ -9,6 +9,8 @@ Some material is copied from my notes, textbooks, online sources, and Champlain 
 Installing FileBeat
 * `sudo apt-get install filebeat`
 
+***
+
 Configuring Filebeat
 * `cd /etc/filebeat`
 * `sudo micro filebeat.yml`
@@ -24,3 +26,9 @@ Configuring Filebeat
 * `sudo filebeat test config -e` shows you config info and output should end with "Config OK"
 * Use filebeat "setup" command to load the recommended index template for writing to Elasticsearch and deploy the sample dashboards for visualizing the data in Kibana.
   - `sudo filebeat setup -e` (may take a while and should complete without errors)
+
+***
+Starting Filebeat
+* Doublecheck that elasticsearch, logstash, and kibana are all running
+* Start filebeat: `sudo service filebeat start`
+* In the side navigation of kibana, click Discover. To see filebeat data, make sure the predefined filebeat-* index pattern is selected. You should see logs from the Filebeat Agent showing up.
