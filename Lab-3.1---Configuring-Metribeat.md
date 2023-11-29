@@ -2,7 +2,7 @@ Some material is copied from my notes, textbooks, online sources, and Champlain 
 
 ***
 
-" Metricbeat is a lightweight shipper that you can install on your servers to periodically collect metrics from the operating system and from services running on the server. Metricbeat takes the metrics and statistics that it collects and ships them to the output that you specify, such as  Logstash - or as we will do in this lab, directly to Elasticsearch.
+"Metricbeat is a lightweight shipper that you can install on your servers to periodically collect metrics from the operating system and from services running on the server. Metricbeat takes the metrics and statistics that it collects and ships them to the output that you specify, such as  Logstash - or as we will do in this lab, directly to Elasticsearch.
 
 Specifically, we will have Metricbeat ship metrics from System and Apache to Elasticsearch and then we can view in Kibana." 
 
@@ -60,3 +60,6 @@ Starting metricbeats:
 
 Metricbeat Analysis
 
+In the Discover section, you can set filters for different fields, such as the service.type: 
+* `service.type: system`
+* `service.type: apache`
