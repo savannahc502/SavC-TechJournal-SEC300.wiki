@@ -32,3 +32,6 @@ Starting Filebeat
 * Doublecheck that elasticsearch, logstash, and kibana are all running
 * Start filebeat: `sudo service filebeat start`
 * In the side navigation of kibana, click Discover. To see filebeat data, make sure the predefined filebeat-* index pattern is selected. You should see logs from the Filebeat Agent showing up.
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC300/assets/113316987/96445ffb-ee98-41a9-9e45-45e8b821807b)
+* Using this filter to search for the apache logs from my browser connections based on my workstation IP 
