@@ -9,3 +9,5 @@ Welcome to the SavC-TechJournal-SEC300 wiki! This chronicles my labs and notes f
 [[Lab 3.1 - Configuring Metribeat]]
 
 [[Lab 3.2 - Configuring Filebeat]]
+
+[[Lab 4.1 - Configuring Logstash]]
