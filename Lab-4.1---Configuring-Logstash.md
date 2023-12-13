@@ -20,6 +20,9 @@ Add More Memory (After Stopping Services)
 * From the AWS Console - Change the Instance Type to t2-Large
 * Restart the server/instance
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC300/assets/113316987/9d78687c-b693-491d-9df5-e9673de4ddab)
+
+
 ***
 # Step 1: Configuring a Basic Pipeline 
 
