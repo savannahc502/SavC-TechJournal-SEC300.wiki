@@ -107,9 +107,7 @@ Run this on filebeat: `sudo rm -rf /var/lib/filebeat/registry`
 
 Start Logstash and then Restart Filebeat: `sudo filebeat -e -c test-filebeat.yml -d "publish"`
 
-***
-# Step 3: Indexing the Data into Elasticsearch
-
+GEOIP Filter: 
 
 Edit the `first-pipeline.conf` filter file section with: 
 ```
@@ -121,3 +119,26 @@ Edit the `first-pipeline.conf` filter file section with:
 Run this on filebeat: `sudo rm -rf /var/lib/filebeat/registry`
 
 Start Logstash and then Restart Filebeat: `sudo filebeat -e -c test-filebeat.yml -d "publish"`
+
+***
+# Step 3: Indexing the Data into Elasticsearch
+
+Edit the `first-pipeline.conf` filter file section with: 
+```
+output {
+    elasticsearch {
+        hosts => [ "your_ip:9200" ]
+        index => "%{[@metadata][beat]}-%{[@metadata][version]}"
+    }
+}
+```
+
+Run this on filebeat: `sudo rm -rf /var/lib/filebeat/registry`
+
+Start Logstash and then Restart Filebeat: `sudo filebeat -e -c test-filebeat.yml -d "publish"`
+
+
+Test the pipeline: 
+* `curl -XGET 'your_server_ip:9200/your_filebeat_index/_search?pretty&q=clientip:83.149.9.216'`
+  * To see a list of available indexes, use this query: curl 'your_ip:9200/_cat/indices?v'.
+
