@@ -12,4 +12,4 @@ Welcome to the SavC-TechJournal-SEC300 wiki! This chronicles my labs and notes f
 
 [[Lab 4.1 - Configuring Logstash]]
 
-[[Lab 4.1 - Auditbeat with Logstash]]
+[[Lab 4.2: Auditbeat with Logstash]]
