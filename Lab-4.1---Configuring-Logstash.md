@@ -87,5 +87,14 @@ output.logstash:
 Run this command to test the configuration in the logstash terminal: 
 `bin/logstash -f first-pipeline.conf --config.reload.automatic`
 
+
+Once logstash starts, in the filebeat terminal, run: `sudo filebeat -e -c test-filebeat.yml -d "publish"`
+
+If successful, a series of events will be written to the console. 
+
+### Parsing Web Logs with the Grok Filter Plugin
+
 ***
 # Step 3: Indexing the Data into Elasticsearch
+
+
