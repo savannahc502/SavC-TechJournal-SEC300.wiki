@@ -94,7 +94,30 @@ If successful, a series of events will be written to the console.
 
 ### Parsing Web Logs with the Grok Filter Plugin
 
+Edit the `first-pipeline.conf` filter file section with: 
+```
+filter {
+    grok {
+        match => { "message" => "%{COMBINEDAPACHELOG}"}
+    }
+}
+```
+
+Run this on filebeat: `sudo rm -rf /var/lib/filebeat/registry`
+
+Start Logstash and then Restart Filebeat: `sudo filebeat -e -c test-filebeat.yml -d "publish"`
+
 ***
 # Step 3: Indexing the Data into Elasticsearch
 
 
+Edit the `first-pipeline.conf` filter file section with: 
+```
+ geoip {
+        source => "clientip"
+    }
+```
+
+Run this on filebeat: `sudo rm -rf /var/lib/filebeat/registry`
+
+Start Logstash and then Restart Filebeat: `sudo filebeat -e -c test-filebeat.yml -d "publish"`
