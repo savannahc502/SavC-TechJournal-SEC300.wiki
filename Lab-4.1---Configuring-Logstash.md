@@ -38,9 +38,54 @@ bin/logstash -e 'input { stdin { } } output { stdout {} }'
   - Logstash adds timestamp and IP address information to the message. 
 * Exit Logstash by issuing a CTRL-D command in the shell where Logstash is running.
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC300/assets/113316987/04ff5629-2558-4952-9ef4-30cd8e289c5d)
 
 ***
 # Step 2: Basic File Parsing with Logstash
+
+```
+cd /root or /home/user 
+wget https://download.elastic.co/demos/logstash/gettingstarted/logstash-tutorial.log.gz
+```
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC300/assets/113316987/c98e480f-da95-438a-952f-836443b029ae)
+* Have to gunzip the file after to decompress it
+
+Create the file first-pipeline.conf in the /usr/share/logstash directory with the following: 
+```
+input {
+    beats {
+        port => "5044"
+    }
+}
+# The filter part of this file is commented out to indicate that it is
+# optional.
+# filter {
+#
+# }
+output {
+    stdout { codec => rubydebug }
+}
+```
+
+Test the configuration: 
+`bin/logstash -f first-pipeline.conf --config.test_and_exit`
+
+### Configure Filebeat to send Test Log to Logstash
+
+Open a new terminal window (we will want Filebeat and Logstash in separate Windows)
+* Create a new file in /etc/filebeat called test-filebeat.yml  with the following lines. Make sure paths points to the example Apache log file, logstash-tutorial.log, that you downloaded earlier 
+```
+filebeat.inputs:
+- type: log
+  paths:
+    - /path/to/file/logstash-tutorial.log 
+output.logstash:
+  hosts: ["your_server_IP:5044"]
+```
+
+Run this command to test the configuration in the logstash terminal: 
+`bin/logstash -f first-pipeline.conf --config.reload.automatic`
 
 ***
 # Step 3: Indexing the Data into Elasticsearch
