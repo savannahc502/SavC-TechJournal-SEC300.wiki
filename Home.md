@@ -21,3 +21,7 @@ Some material may be copied from my notes, textbooks, online sources, and Champl
 # Radio Frequency Security Spring 2024
 
 [[Lab 1-1: Heatmap Site Survey]]
+* Useful Documentation: 
+  - [SolarWinds: What is a Wi-Fi Heat Map?](https://www.solarwinds.com/resources/it-glossary/wi-fi-heat-map)
+  - [SecureEdge: WiFi Heat Map: A Complete Guide for Better Coverage](https://techgrid.com/blog/wifi-heatmaps-guide)
+  - [NetSpot: Use WiFi Heatmap for network improvements](https://www.netspotapp.com/wifi-heat-map/wifi-heatmapper.html)
