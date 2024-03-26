@@ -17,6 +17,7 @@ Some material may be copied from my notes, textbooks, online sources, and Champl
 [[Lab 4.1 - Configuring Logstash]]
 
 [[Lab 4.2: Auditbeat with Logstash]]
+  - **Lab Documentation Not Imported**
 
 ***
 # Radio Frequency Security Spring 2024
