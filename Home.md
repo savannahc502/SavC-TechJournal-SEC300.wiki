@@ -22,3 +22,4 @@ Some material may be copied from my notes, textbooks, online sources, and Champl
 # Radio Frequency Security Spring 2024
 
 [[Lab 1.1: Heatmap Site Survey]]
+* [[Common RF Device: Bluetooth Headphones]]
