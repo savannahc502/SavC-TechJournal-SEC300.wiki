@@ -42,3 +42,9 @@ Lab Procedure:
 ![idxmap](https://github.com/savannahc502/SavC-TechJournal-SEC300/assets/113316987/b3d18a4c-3bb6-4cf7-a68a-f38e38e2d506)
 
 ***
+Post Lab Questions to Think About: 
+* What do you notice about the heatmap?
+* Are the results surprising at all?
+* If you were to take another heatmap survey what would you do differently?
+* Do you notice any areas of weak signal?
+* If you were the network administrator for this network, what changes would you make to ensure all users have a good signal from any location in your map?
