@@ -1,6 +1,9 @@
-Welcome to the SavC-TechJournal-SEC300 wiki! This chronicles my labs and notes from Champlain College's SEC-300 class. Some material may be copied from my notes, textbooks, online sources, and Champlain College's materials. **Copying from this or any of my wikis is discouraged due to your risk of committing plagiarism and copyright issues.** 
+Welcome to the SavC-TechJournal-SEC300 wiki! This chronicles my labs and notes from Champlain College's SEC-300 classes, which are elective 1-credit courses. 
+
+Some material may be copied from my notes, textbooks, online sources, and Champlain College's materials. **Copying from this or any of my wikis is discouraged due to your risk of committing plagiarism and copyright issues.** 
 
 ***
+# ELK Stack Fall 2023
 
 [[Lab 1 - Setting up Elastic in AWS]]
 
@@ -13,3 +16,8 @@ Welcome to the SavC-TechJournal-SEC300 wiki! This chronicles my labs and notes f
 [[Lab 4.1 - Configuring Logstash]]
 
 [[Lab 4.2: Auditbeat with Logstash]]
+
+***
+# Radio Frequency Security Spring 2024
+
+[[Lab 1-1: Heatmap Site Survey]]
