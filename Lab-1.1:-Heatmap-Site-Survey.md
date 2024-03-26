@@ -32,5 +32,10 @@ Receiving Radio Frequencies:
 Heat Mapping: visualizing and analyzing the distribution and strength of Radio Frequency signals within a given area.
 * Mobility Engineers will often create a “HeatMap” that visually represents the signal strength and coverage boundaries of a given area.
 
-Lab Goal: Build a floor plan, import it into the app [NetSpot](https://www.netspotapp.com/wifi-analyzer/), and scan the Radio Frequencies in the app
-* This product is actually no longer free, so we now are trying Ekahau Heat Map
+Lab Goal: Build a floor plan, import it into the app [NetSpot](https://www.netspotapp.com/wifi-analyzer/), and scan the Radio Frequencies in the app > This product is actually no longer free, so we now are trying Ekahau Heat Map
+
+Lab Procedure: 
+* Use [Draw.IO](http://draw.io/) or a similar tool to build a floorplan of the floor that you will survey. You can also import a floor plan. 
+* Open Ekahua heat map and create the map using the instructions provided in the application 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC300/assets/113316987/5dae82f9-b6d9-4f6f-9015-852e964d20c9)
