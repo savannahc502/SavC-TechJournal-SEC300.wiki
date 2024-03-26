@@ -45,7 +45,7 @@ Lab Procedure:
 
 
 ***
-# Post Lab Questions to Think About: 
+# Post Lab Questions:
 * What do you notice about the heatmap?
 * Are the results surprising at all?
 * If you were to take another heatmap survey what would you do differently?
