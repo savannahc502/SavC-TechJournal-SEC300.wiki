@@ -36,6 +36,9 @@ Lab Goal: Build a floor plan, import it into the app [NetSpot](https://www.netsp
 
 Lab Procedure: 
 * Use [Draw.IO](http://draw.io/) or a similar tool to build a floorplan of the floor that you will survey. You can also import a floor plan. 
-* Open Ekahua heat map and create the map using the instructions provided in the application 
+* Open [Ekahua heat map](https://www.ekahau.com/solutions/wi-fi-heatmaps/) and create the map using the instructions provided in the application 
+  - In our case we uploaded an image from Google Maps and created the heat map from there. 
 
-![image](https://github.com/savannahc502/SavC-TechJournal-SEC300/assets/113316987/5dae82f9-b6d9-4f6f-9015-852e964d20c9)
+![idxmap](https://github.com/savannahc502/SavC-TechJournal-SEC300/assets/113316987/b3d18a4c-3bb6-4cf7-a68a-f38e38e2d506)
+
+***
