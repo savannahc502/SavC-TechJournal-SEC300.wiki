@@ -41,6 +41,9 @@ Lab Procedure:
 
 ![idxmap](https://github.com/savannahc502/SavC-TechJournal-SEC300/assets/113316987/b3d18a4c-3bb6-4cf7-a68a-f38e38e2d506)
 
+![completedheatmap](https://github.com/savannahc502/SavC-TechJournal-SEC300/assets/113316987/0a4ab795-177e-4964-bf33-2a5536a5ca15)
+
+
 ***
 Post Lab Questions to Think About: 
 * What do you notice about the heatmap?
