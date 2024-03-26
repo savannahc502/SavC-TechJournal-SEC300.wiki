@@ -45,9 +45,15 @@ Lab Procedure:
 
 
 ***
-Post Lab Questions to Think About: 
+# Post Lab Questions to Think About: 
 * What do you notice about the heatmap?
 * Are the results surprising at all?
 * If you were to take another heatmap survey what would you do differently?
 * Do you notice any areas of weak signal?
 * If you were the network administrator for this network, what changes would you make to ensure all users have a good signal from any location in your map?
+
+***
+# Further Readings
+* [SolarWinds: What is a Wi-Fi Heat Map?](https://www.solarwinds.com/resources/it-glossary/wi-fi-heat-map)
+* [SecureEdge: WiFi Heat Map: A Complete Guide for Better Coverage](https://techgrid.com/blog/wifi-heatmaps-guide)
+* [NetSpot: Use WiFi Heatmap for network improvements](https://www.netspotapp.com/wifi-heat-map/wifi-heatmapper.html)
