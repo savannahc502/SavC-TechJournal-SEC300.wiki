@@ -4,7 +4,7 @@ Some material may be copied from my notes, textbooks, online sources, and Champl
 
 ***
 # ELK Stack Fall 2023
-ELK (Elasticsearch, Logstash, Kibana) Stack is a combinations of several projects that together collects, processes, and organizes data from multiple sources. ELK is open source, and in this course we utilized AWS to customize our own ELK stack and explore the basic functions of it. 
+[ELK](https://www.elastic.co/elastic-stack) (Elasticsearch, Logstash, Kibana) Stack is a combinations of several projects that together collects, processes, and organizes data from multiple sources. ELK is open source, and in this course we utilized AWS to customize our own ELK stack and explore the basic functions of it. 
 
 [[Lab 1 - Setting up Elastic in AWS]]
 
