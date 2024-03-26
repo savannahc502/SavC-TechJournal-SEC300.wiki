@@ -33,4 +33,4 @@ Heat Mapping: visualizing and analyzing the distribution and strength of Radio F
 * Mobility Engineers will often create a “HeatMap” that visually represents the signal strength and coverage boundaries of a given area.
 
 Lab Goal: Build a floor plan, import it into the app [NetSpot](https://www.netspotapp.com/wifi-analyzer/), and scan the Radio Frequencies in the app
-* 
+* This product is actually no longer free, so we now are trying Ekahau Heat Map
