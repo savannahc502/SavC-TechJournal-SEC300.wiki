@@ -5,3 +5,5 @@ Some material is copied from my notes, textbooks, online sources, and Champlain 
 * [Logging in and Starting Services](https://github.com/savannahc502/SavC-TechJournal-SEC300/wiki/Lab-2---ElasticSearch-Queries#prelab)
 
 ***
+
+**Lab Documentation Not Imported**
