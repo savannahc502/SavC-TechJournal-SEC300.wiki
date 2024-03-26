@@ -30,5 +30,7 @@ Receiving Radio Frequencies:
 ***
 # Lab: Heat Mapping Site Survey
 Heat Mapping: visualizing and analyzing the distribution and strength of Radio Frequency signals within a given area.
+* Mobility Engineers will often create a “HeatMap” that visually represents the signal strength and coverage boundaries of a given area.
 
 Lab Goal: Build a floor plan, import it into the app [NetSpot](https://www.netspotapp.com/wifi-analyzer/), and scan the Radio Frequencies in the app
+* 
