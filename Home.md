@@ -24,6 +24,6 @@ Some material may be copied from my notes, textbooks, online sources, and Champl
 [[Lab 1.1: Heatmap Site Survey]]
 * [[Common RF Device: Bluetooth Headphones]]
 
-[[Notes: Legal and Ethical Aspects of RF]]
-
-[[Useful Resources: Legal and Ethical Aspects of RF]]
+[[Lab 2.1: WiGLE]]
+* [[Notes: Legal and Ethical Aspects of RF]]
+* [[Useful Resources: Legal and Ethical Aspects of RF]]
