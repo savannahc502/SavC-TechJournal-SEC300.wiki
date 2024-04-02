@@ -25,5 +25,3 @@ Some material may be copied from my notes, textbooks, online sources, and Champl
 * [[Common RF Device: Bluetooth Headphones]]
 
 [[Lab 2.1: WiGLE]]
-* [[Notes: Legal and Ethical Aspects of RF]]
-* [[Useful Resources: Legal and Ethical Aspects of RF]]
