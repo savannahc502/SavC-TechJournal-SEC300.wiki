@@ -25,3 +25,4 @@ Some material may be copied from my notes, textbooks, online sources, and Champl
 * [[Common RF Device: Bluetooth Headphones]]
 
 [[Lab 2.1: WiGLE]]
+* [[Illegal RF Use Case Study]]
