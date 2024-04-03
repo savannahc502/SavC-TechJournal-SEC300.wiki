@@ -47,6 +47,8 @@ Signal Jamming is a pretty severe crime as these devices can interfere with comm
 ***
 # Lab 2: WiGLE Ethics
 
+
+
 ***
 # Further Readigns
 
