@@ -73,7 +73,7 @@ Personal opinion on this information being public (ethical or not):
 
 Resources: 
 * https://www.fortinet.com/resources/cyberglossary/wardriving
-* https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://usa.kaspersky.com/resource-center/definitions/what-is-wardriving&ved=2ahUKEwj17cuj7aiFAxXCEmIAHSsiDzQQFnoECB8QAw&usg=AOvVaw1VeXnEuj8jRh18VdXvkLqq 
+* https://usa.kaspersky.com/resource-center/definitions/what-is-wardriving
 
 ***
 # Further Readigns
