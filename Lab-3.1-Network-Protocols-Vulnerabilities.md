@@ -48,6 +48,26 @@ SMS Phishing (Smishing) is a social engineering attack that involves sending mal
 ***
 # Lab 3: Network Protocols Vulnerabilities 
 
+PLMN: PLMN means Public Land Mobile Network and is the mobile operator cellular network. Each PLMN has a unique code that combines with the MMC, or Mobile Country Code, and the MNC, Mobile Network Code. 
+
+PCI: PCI stands for the Physical Cell ID and is the identifier of a network cell in the physical layer. It is an important parameter used in both LTE, Long-Term Evolution, and 5G cellular networks. It is assigned to each cell within a network to tell the difference between neighboring ones. 
+
+TAC: TAC or Type Allocation Code is the first eight-digit portion of the 15-digit IMEI or 16-digit IMESV. Tac is used to identify a cellular device’s manufacturer and model number, along with what it approved. It was formerly known as the Type Approval Code. 
+	
+LTE: LTE stands for Long Term Evolution, or known as 4G LTE. It’s standard for wireless data transmission for tasks such as downloading websites, music, and videos. 
+
+SIM: SIM stands for Subscriber Identity Module. A SIM card is given to you by your provider when you purchase a cellular phone and want to connect it to cell towers in order to have access to data. The SIM card is used to authenticate the user and ensure that they are accurately billed for used airtime. The SIM card also stores phone messages, directories, information on roaming, and voice and data services. 
+
+EARFCN DL: This stands for E-UTRA Absolute Radio Frequency Radio Number. It is used as a unique identifier for radio frequency channels in LTE, or Long Term Evolution, cellular networks. It is associated with identifying the carrier frequency, bandwidth, and duplex mode of the channel. EARFCN DL is a ten-bit number that can range from 0 to 65535. 
+
+
+***
+
+Finding 1: You cannot rely on the PCI number to determine which Cell Tower is your own. PCI numbers are assigned to a group of cell towers on a similar network (it gets more specific than that but the important concept is that multiple cell towers can have the same PCI). However, each tower will have its own EARFCN DL to specify the exact radio frequency channel that the tower uses for downlink communication, which can help identify a unique tower. This was a lesson Savannah learned while trying to find her cell tower and initially mistaking one in Colchester as hers, when the actual tower is closer to UVM’s University Heights. 
+
+Finding 2: A good download speed is at least 100Mbps (Milibites per second) and a good upload speed is at least 10Mbps. Luckily phones will have 10 MHz (Megahertz) depending on the provider and how far away the tower is.  
+
+Finding 3: Uplink and downlink frequencies are related but different. The downlink frequency is what the cell tower uses to transmit data to the mobile phones it is serving, which is why it is unique and is used as a part of the EARFCN DL identification scheme. Uplink frequency is what the phones use to transmit data back to the specific cell tower, which is why the frequencies for each tower tend to be close to one another. For example, Savannah’s cell tower frequencies: 
 
 
 ***
