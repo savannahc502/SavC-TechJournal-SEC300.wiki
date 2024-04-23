@@ -15,4 +15,6 @@ Is there any Metadata? → Yes, told us the music name and station (Put You in a
 ***
 Deliverable 3: Record a 10-30-second snippet of the frequency you found. Can you hear it clearly? Did you use any additional techniques to “clear up” the frequency?
 
-[Google Drive Share Link](https://drive.google.com/file/d/1cEPPBNBmxoX94ggNyQs7aZ7OKx5kd3E9/view?usp=sharing): Recording from 105.1 FM – “Living on a Prayer” came through very clearly and we did not need to clear off the frequency. However, we could have brought the hardware outside so that the building walls did not interfere with the signals as much as they likely did.
+https://github.com/savannahc502/SavC-TechJournal-SEC300/assets/113316987/cdcfc60c-03cb-4061-bd63-c541effc2fb7
+
+Recording from 105.1 FM – “Living on a Prayer” came through very clearly and we did not need to clear off the frequency. However, we could have brought the hardware outside so that the building walls did not interfere with the signals as much as they likely did.
