@@ -28,3 +28,7 @@ Some material may be copied from my notes, textbooks, online sources, and Champl
 * [[Illegal RF Use Case Study]]
 
 [[Lab 3.1 Network Protocols Vulnerabilities]]
+
+[[Lab 4.1: Receiving Radio]]
+
+[[Lab 5.1: Making NFC Tags]]
