@@ -27,7 +27,7 @@ Submit a screenshot(s) or screen recording demonstrating a creative way you were
 
 Malicious actors can use NFC/RFID technology to spread malicious content onto other's devices or manipulate someone in a social engineering attack. "NFC (Near Field Communication) is a wireless communication technology that operates over short distances. It allows devices, such as smartphones, tablets, or even credit cards, to establish a connection by simply being in close proximity or making contact with each other" (Blue Goat Cyber). Eavesdropping is when a malicious actors intercepts the communications between two NFC enabled devices. This can occur when an attacker uses a NFC reader in close proximity to a victim's device and collects data about it without the user's knowledge. This can be especially bad if the device is not well secured, as the attacker can exploit NFC to gain access to personal information on that device (credit card details, credentials, contact information and more). Attackers tend to use NFC vulnerabilities for financial gain. Recently, more advanced NFC technology has enabled attackers to develop "contactless ATM skimmers" that steal card details from contactless cards via NFC. "These skimmers are designed to blend seamlessly with legitimate ATM machines, making it incredibly challenging for users to detect the fraudulent activity."
 
-
+For my grandparents and parents, I would recommend investing in RFID sleeves for their debit and credit cards so that they are protected from such attacks. Addito9onaly, during travel they can use a RFID protected pouch for their wallet and phone.
 
 Resources:
 * https://nordvpn.com/blog/nfc-security/
