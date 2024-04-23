@@ -1,3 +1,18 @@
+# Introduction and Setup Instructions
+
+In this lab we are going to configure the RTL-SDR to receive radio signals, and discover the different features of SDR# (SDRSharp).
+
+Step 1: Configure the RTL-SDR drivers
+* Follow the instructions provided from the official documentation of the RTL-SDR [linked here](https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/). Navigate to the section titled “SDR# (SDRSharp) Set Up Guide” and follow the steps.
+> ⚠️Be careful when you reach the step where you are using Zadig.exe as you could accidentally overwrite an important driver on your machine! ⚠️
+
+Step 2: Configuring SDR#
+* Now that the drivers are configured, we can begin exploring SDR#. There are many settings within SDR#, but we’re going to focus on a few to maximize the audio quality of the frequencies we’re receiving.
+* Under the Radio tab, we have several options to choose from. The main ones we’ll focus on are WFM, NFM, and AM.
+
+For the time being, select WFM (Wideband Frequency Modulation). Under the “Source: RTL-SDR USB” tab, check the ‘Tuner AGC’ box. Tuner AGC enables the RTL-SDR tuners Automatic Gain Control. The AGC's attempt to automatically optimize the signal-to-noise ratio of the signals.
+
+***
 Deliverable 1: Provide a screenshot of SDR# showing the RTL-SDR is recognized by the software. 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SEC300/assets/113316987/adfda0e0-bc27-4be9-a670-5ad20f77ec88)
